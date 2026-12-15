@@ -9,32 +9,35 @@
   可重放、可门禁、有预算的治理型 Agent。
 </p>
 
-LOOM Community is the maintenance home for the LOOM family of open-source agent projects. We build agents whose actions can be inspected, approved, and bounded — not just prompted and hoped for.
-
-The name comes from weaving: the **warp** is the deterministic workflow that holds the structure, and the **weft** is the agent's dynamic execution threading through it. Governance decides where the weft may pass, and how far.
+LOOM Community builds open-source tools for governed agents whose actions can be inspected, approved, and bounded.
 
 ## Principles
 
-- **Replayable** — A journal records decisions, tool calls, and side effects, so runs can be replayed, audited, and rolled back.
-- **Gateable** — Writes, deletions, and network actions are approved by risk tier, and the parameters approved are exactly the parameters executed.
-- **Budgeted** — Tokens, time, and tool calls run under hard limits. When a limit is hit, the agent stops in a structured way instead of running away.
+- **Replayable** — Runs preserve the decisions, tool calls, and side effects needed for replay and audit.
+- **Gated** — Risky writes, deletions, and network actions pass approval gates with the exact parameters that will execute.
+- **Budgeted** — Tokens, time, and tool calls run under hard limits.
 
 ## Projects
 
-| Project | What it is | Status |
-| --- | --- | --- |
-| [loom](https://github.com/loom-community/loom) | A minimal, extensible agent runtime framework (Python, package `loomai`) | Active development; P0 hardening in progress; not yet published to PyPI |
-| [loom-agent](https://github.com/loom-community/loom-agent) | A personal agent application built on LOOM governance | Design complete; implementation queued |
-| [loom-code](https://github.com/loom-community/loom-code) | A coding agent application (TypeScript + Ink + Bun) sharing the LOOM governance spec | Design complete; implementation queued |
+| Project | One-line description | Status | Install | Documentation |
+| --- | --- | --- | --- | --- |
+| [loom](https://github.com/loom-community/loom) | Minimal extensible agent runtime (`loom-runtime`, import `loom`) | `0.0.5` released | `pip install loom-runtime` | [Bilingual docs](https://loom-community.github.io/docs/) |
+| [loom-code](https://github.com/loom-community/loom-code) | Governed Rust coding agent | `v0.1.0` GitHub Release; install packages in development | See the [release](https://github.com/loom-community/loom-code/releases/tag/v0.1.0) | [loom-code guide](https://loom-community.github.io/docs/loom-code/) |
+| [loom-agent](https://github.com/loom-community/loom-agent) | Multi-endpoint personal agent with a LOOM governance kernel | In development; P2 governance injection in progress | Not published to npm or PyPI | [loom-agent guide](https://loom-community.github.io/docs/loom-agent/) |
+| [docs](https://github.com/loom-community/docs) | Bilingual tutorial site for the LOOM ecosystem | Published site | — | [Open the site](https://loom-community.github.io/docs/) |
 
-`loom` provides the runtime and the shared governance semantics — journal, policy, and budget. `loom-agent` and `loom-code` are sibling applications on top of those semantics, for personal work and for coding. Each project evolves in its own repository; this organization keeps them maintained together.
+`loom` is Apache-2.0, `loom-code` is Apache-2.0, `loom-agent` is GPL-3.0, and `docs` contains the bilingual tutorials and guides. The projects do not share a single release or package lifecycle.
 
 ## 中文简介
 
-LOOM Community 是 LOOM 系列开源 Agent 项目的维护社区。我们做的不是“提示词驱动、听天由命”的 Agent，而是行为可检查、可审批、有边界的治理型 Agent：运行过程有 journal 可重放审计，写、删、网络等动作按风险分级门禁审批，token、时间与工具调用有硬预算上限。
+LOOM Community 构建治理型 Agent 的开源工具，让行为可检查、可审批、有边界。
 
-旗下三仓：`loom` 是极简可扩展的 Agent 运行时框架（Python，包名 `loomai`，P0 加厚中，尚未发布到 PyPI）；`loom-agent` 是个人 Agent 应用，`loom-code` 是编码 Agent 应用（TypeScript + Ink + Bun），两者设计已完成、实施排队中。框架提供 journal / policy / budget 的共享治理语义，两个应用同级并行、各自独立演进。
+- **可重放**：保留运行所需的决定、工具调用和副作用，支持重放与审计。
+- **可门禁**：高风险写入、删除和网络动作经过审批，并绑定将要执行的确切参数。
+- **有预算**：token、时间和工具调用受硬上限约束。
+
+上表中的 `loom` 是已发布 `0.0.5` 的极简可扩展运行时，`loom-code` 是已发布 v0.1.0 的治理型 Rust coding agent，`loom-agent` 仍在开发且 P2 治理注入进行中，`docs` 是双语教程站。各仓库的许可证和发布周期独立。
 
 ## Contributing
 
-Issues and discussions are welcome in each project repository. Projects in this organization are licensed under Apache-2.0 unless noted otherwise in the repository.
+Issues and discussions are welcome in each project repository. Check the repository README for its current development instructions and license.
