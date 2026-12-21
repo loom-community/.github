@@ -21,9 +21,9 @@ LOOM Community builds open-source tools for governed agents whose actions can be
 
 | Project | One-line description | Status | Install | Documentation |
 | --- | --- | --- | --- | --- |
-| [loom](https://github.com/loom-community/loom) | Minimal extensible agent runtime (`loom-runtime`, import `loom`) | `0.0.5` released | `pip install loom-runtime` | [Bilingual docs](https://loom-community.github.io/docs/) |
-| [loom-code](https://github.com/loom-community/loom-code) | Governed Rust coding agent | `v0.1.0` GitHub Release; install packages in development | See the [release](https://github.com/loom-community/loom-code/releases/tag/v0.1.0) | [loom-code guide](https://loom-community.github.io/docs/loom-code/) |
-| [loom-agent](https://github.com/loom-community/loom-agent) | Multi-endpoint personal agent with a LOOM governance kernel | In development; P2 governance injection in progress | Not published to npm or PyPI | [loom-agent guide](https://loom-community.github.io/docs/loom-agent/) |
+| [loom](https://github.com/loom-community/loom) | Minimal extensible agent runtime (`loom-runtime`, import `loom`) | `0.0.8` released on PyPI | `pip install loom-runtime` | [Bilingual docs](https://loom-community.github.io/docs/) |
+| [loom-code](https://github.com/loom-community/loom-code) | Governed Rust coding agent | `v0.1.1` released with nine assets. Binaries and installers are unsigned and unnotarized. | [Download v0.1.1](https://github.com/loom-community/loom-code/releases/tag/v0.1.1) | [loom-code guide](https://loom-community.github.io/docs/loom-code/) |
+| [loom-agent](https://github.com/loom-community/loom-agent) | Multi-endpoint personal agent with a LOOM governance kernel | P2 runtime boundary enforced. Connectors are in development. | Not published to npm or PyPI | [loom-agent guide](https://loom-community.github.io/docs/loom-agent/) |
 | [docs](https://github.com/loom-community/docs) | Bilingual tutorial site for the LOOM ecosystem | Published site | — | [Open the site](https://loom-community.github.io/docs/) |
 
 `loom` is Apache-2.0, `loom-code` is Apache-2.0, `loom-agent` is GPL-3.0, and `docs` contains the bilingual tutorials and guides. The projects do not share a single release or package lifecycle.
@@ -36,7 +36,11 @@ LOOM Community 构建治理型 Agent 的开源工具，让行为可检查、可�
 - **可门禁**：高风险写入、删除和网络动作经过审批，并绑定将要执行的确切参数。
 - **有预算**：token、时间和工具调用受硬上限约束。
 
-上表中的 `loom` 是已发布 `0.0.5` 的极简可扩展运行时，`loom-code` 是已发布 v0.1.0 的治理型 Rust coding agent，`loom-agent` 仍在开发且 P2 治理注入进行中，`docs` 是双语教程站。各仓库的许可证和发布周期独立。
+- `loom` 是极简可扩展的 Agent 运行时。`loom-runtime 0.0.8` 已发布到 PyPI。
+- `loom-code` 是治理型 Rust 编程智能体。[v0.1.1](https://github.com/loom-community/loom-code/releases/tag/v0.1.1) 已发布 9 个资产，二进制文件和安装包均未签名、未公证。
+- `loom-agent` 是带 LOOM 治理内核的多端个人智能体。P2 运行时边界已强制执行，连接器仍在开发中，尚未发布到 npm 或 PyPI。
+
+各项目的许可证和发布周期独立。使用指南见[双语教程站](https://loom-community.github.io/docs/zh/)。
 
 ## Contributing
 
