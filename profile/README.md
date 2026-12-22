@@ -21,9 +21,11 @@ LOOM Community builds open-source tools for governed agents whose actions can be
 
 | Project | One-line description | Status | Install | Documentation |
 | --- | --- | --- | --- | --- |
-| [loom](https://github.com/loom-community/loom) | Minimal extensible agent runtime (`loom-runtime`, import `loom`) | `0.0.8` released on PyPI | `pip install loom-runtime` | [Bilingual docs](https://loom-community.github.io/docs/) |
+| [loom](https://github.com/loom-community/loom) | Minimal extensible agent runtime (`loom-runtime`, import `loom`) | `0.0.10` released on PyPI | `pip install loom-runtime` | [Bilingual docs](https://loom-community.github.io/docs/) |
 | [loom-code](https://github.com/loom-community/loom-code) | Governed Rust coding agent | `v0.1.1` released with nine assets. Binaries and installers are unsigned and unnotarized. | [Download v0.1.1](https://github.com/loom-community/loom-code/releases/tag/v0.1.1) | [loom-code guide](https://loom-community.github.io/docs/loom-code/) |
 | [loom-agent](https://github.com/loom-community/loom-agent) | Multi-endpoint personal agent with a LOOM governance kernel | P2 runtime boundary enforced. Connectors are in development. | Not published to npm or PyPI | [loom-agent guide](https://loom-community.github.io/docs/loom-agent/) |
+| [loomia](https://github.com/loom-community/loomia) | Hand-written LLM education project with a tiny PyTorch model core | About 3.2M parameters; model core under 400 lines | `pip install -e .` from source | [loomia guide](https://loom-community.github.io/docs/loomia/) |
+| [loomia-train](https://github.com/loom-community/loomia-train) | Training companion for loomia data, pretraining, SFT, PEFT, and weights | Training 01 pretraining implemented; later chapters in progress | Source checkout | [loomia-train guide](https://loom-community.github.io/docs/loomia-train/) |
 | [docs](https://github.com/loom-community/docs) | Bilingual tutorial site for the LOOM ecosystem | Published site | — | [Open the site](https://loom-community.github.io/docs/) |
 
 `loom` is Apache-2.0, `loom-code` is Apache-2.0, `loom-agent` is GPL-3.0, and `docs` contains the bilingual tutorials and guides. The projects do not share a single release or package lifecycle.
@@ -36,9 +38,11 @@ LOOM Community 构建治理型 Agent 的开源工具，让行为可检查、可�
 - **可门禁**：高风险写入、删除和网络动作经过审批，并绑定将要执行的确切参数。
 - **有预算**：token、时间和工具调用受硬上限约束。
 
-- `loom` 是极简可扩展的 Agent 运行时。`loom-runtime 0.0.8` 已发布到 PyPI。
+- `loom` 是极简可扩展的 Agent 运行时。`loom-runtime 0.0.10` 已发布到 PyPI。
 - `loom-code` 是治理型 Rust 编程智能体。[v0.1.1](https://github.com/loom-community/loom-code/releases/tag/v0.1.1) 已发布 9 个资产，二进制文件和安装包均未签名、未公证。
 - `loom-agent` 是带 LOOM 治理内核的多端个人智能体。P2 运行时边界已强制执行，连接器仍在开发中，尚未发布到 npm 或 PyPI。
+- `loomia` 是手写 LLM 教学项目，核心模型不到 400 行，约 3.2M 参数。
+- `loomia-train` 是 loomia 的训练配套仓，训练 01 预训练链路已实现，后续 SFT/PEFT 篇章仍在进行中。
 
 各项目的许可证和发布周期独立。使用指南见[双语教程站](https://loom-community.github.io/docs/zh/)。
 
