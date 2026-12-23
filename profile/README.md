@@ -23,12 +23,12 @@ LOOM Community builds open-source tools for governed agents whose actions can be
 | --- | --- | --- | --- | --- |
 | [loom](https://github.com/loom-community/loom) | Minimal extensible agent runtime (`loom-runtime`, import `loom`) | `0.0.10` released on PyPI | `pip install loom-runtime` | [Bilingual docs](https://loom-community.github.io/docs/) |
 | [loom-code](https://github.com/loom-community/loom-code) | Governed Rust coding agent | `v0.1.1` released with nine assets. Binaries and installers are unsigned and unnotarized. | [Download v0.1.1](https://github.com/loom-community/loom-code/releases/tag/v0.1.1) | [loom-code guide](https://loom-community.github.io/docs/loom-code/) |
-| [loom-agent](https://github.com/loom-community/loom-agent) | Multi-endpoint personal agent with a LOOM governance kernel | P2 runtime boundary enforced. Connectors are in development. | Not published to npm or PyPI | [loom-agent guide](https://loom-community.github.io/docs/loom-agent/) |
+| [loom-agent](https://github.com/loom-community/loom-agent) | Multi-endpoint personal agent with a LOOM governance kernel | P2 runtime boundary enforced. Feishu, DingTalk, and IMAP connectors exist but are off by default and verified only against fake CLIs and fixtures. | Not published to npm or PyPI | [loom-agent guide](https://loom-community.github.io/docs/loom-agent/) |
 | [loomia](https://github.com/loom-community/loomia) | Hand-written LLM education project with a tiny PyTorch model core | About 3.2M parameters; model core under 400 lines | `pip install -e .` from source | [loomia guide](https://loom-community.github.io/docs/loomia/) |
-| [loomia-train](https://github.com/loom-community/loomia-train) | Training companion for loomia data, pretraining, SFT, PEFT, and weights | Training 01 pretraining implemented; later chapters in progress | Source checkout | [loomia-train guide](https://loom-community.github.io/docs/loomia-train/) |
+| [loomia-train](https://github.com/loom-community/loomia-train) | Training companion for loomia data, pretraining, SFT, PEFT, and weights | Training 01 pretraining and Training 02 SFT implemented; PEFT chapters in progress | `pip install -e . --no-deps` from source | [loomia-train guide](https://loom-community.github.io/docs/loomia-train/) |
 | [docs](https://github.com/loom-community/docs) | Bilingual tutorial site for the LOOM ecosystem | Published site | — | [Open the site](https://loom-community.github.io/docs/) |
 
-`loom` is Apache-2.0, `loom-code` is Apache-2.0, `loom-agent` is GPL-3.0, and `docs` contains the bilingual tutorials and guides. The projects do not share a single release or package lifecycle.
+`loom`, `loom-code`, `loomia`, and `loomia-train` are Apache-2.0, `loom-agent` is GPL-3.0, and `docs` contains the bilingual tutorials and guides. The projects do not share a single release or package lifecycle.
 
 ## 中文简介
 
@@ -40,9 +40,9 @@ LOOM Community 构建治理型 Agent 的开源工具，让行为可检查、可�
 
 - `loom` 是极简可扩展的 Agent 运行时。`loom-runtime 0.0.10` 已发布到 PyPI。
 - `loom-code` 是治理型 Rust 编程智能体。[v0.1.1](https://github.com/loom-community/loom-code/releases/tag/v0.1.1) 已发布 9 个资产，二进制文件和安装包均未签名、未公证。
-- `loom-agent` 是带 LOOM 治理内核的多端个人智能体。P2 运行时边界已强制执行，连接器仍在开发中，尚未发布到 npm 或 PyPI。
+- `loom-agent` 是带 LOOM 治理内核的多端个人智能体。P2 运行时边界已强制执行，飞书、钉钉、IMAP 连接器已实现但默认关闭，只用假 CLI 和夹具验证，尚未发布到 npm 或 PyPI。
 - `loomia` 是手写 LLM 教学项目，核心模型不到 400 行，约 3.2M 参数。
-- `loomia-train` 是 loomia 的训练配套仓，训练 01 预训练链路已实现，后续 SFT/PEFT 篇章仍在进行中。
+- `loomia-train` 是 loomia 的训练配套仓，训练 01 预训练与训练 02 SFT 全参微调已落地，训练 03/04 的 LoRA、Adapter、Prefix-Tuning 仍在进行中。
 
 各项目的许可证和发布周期独立。使用指南见[双语教程站](https://loom-community.github.io/docs/zh/)。
 
