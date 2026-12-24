@@ -5,9 +5,15 @@
 <h1 align="center">LOOM</h1>
 
 <p align="center">
-  <strong>Governed agents you can replay, gate, and budget.</strong><br />
+  <strong>Loop Orchestration &amp; Operations Management</strong><br />
+  Governed agents you can replay, gate, and budget.<br />
   可重放、可门禁、有预算的治理型 Agent。
 </p>
+
+**LOOM** stands for **Loop Orchestration & Operations Management**. Like a
+loom weaving cloth, LOOM weaves agent runs (the weft) through deterministic
+workflow structure (the warp): the warp is fixed and inspectable, the weft
+moves through it and produces the result.
 
 LOOM Community builds open-source tools for governed agents whose actions can be inspected, approved, and bounded.
 
