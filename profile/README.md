@@ -24,6 +24,8 @@ LOOM 是一个构建治理型 Agent 的开源生态。它把 Agent 运行组织�
 | [loom-evolve](https://github.com/loom-community/loom-evolve) | Governed scaffold evolution engine for RSI experiments. | 面向 RSI 实验的受治理 scaffold 进化引擎。 |
 | [loomia](https://github.com/loom-community/loomia) | Tiny hand-written PyTorch LLM for learning model fundamentals. | 用于学习模型基础的手写极小 PyTorch LLM。 |
 | [loomia-train](https://github.com/loom-community/loomia-train) | Training companion for data, pretraining, SFT, PEFT, RL, and weights. | 覆盖数据、预训练、SFT、PEFT、RL 和权重的训练配套项目。 |
+| [loomia-infer](https://github.com/loom-community/loomia-infer) | Teaching-scale inference engine with KV caching, scheduling, streaming, and a minimal OpenAI-compatible endpoint; no real checkpoint or quality/performance claim. | 教学规模推理引擎，包含 KV cache、调度、流式输出和最小 OpenAI 兼容端点；不提供真实 checkpoint，也不宣称质量或性能。 |
+| [loomia-eval](https://github.com/loom-community/loomia-eval) | Local deterministic evaluation framework with explicit task, adapter, scorer, and report boundaries; tiny fixtures validate mechanics only. | 本地确定性评测框架，明确 task、adapter、scorer 和 report 边界；tiny fixture 只验证机制。 |
 | [docs](https://github.com/loom-community/docs) | Bilingual English and Simplified Chinese documentation site. | 英文与简体中文双语文档站。 |
 
 ## Getting Started / 开始使用
